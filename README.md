@@ -38,7 +38,7 @@ Surveys, census, antimicrobial resistance, climate and air quality, and the tool
   <a href="https://saketlab.github.io/anumaan/"><img src="https://raw.githubusercontent.com/saketlab/anumaan/main/man/figures/logo.png" height="120" alt="anumaan"></a>
   <a href="https://mospir.saketlab.org/"><img src="https://raw.githubusercontent.com/saketkc/mospiR/main/man/figures/logo.png" height="120" alt="mospiR"></a>
   <a href="https://nesstarr.saketlab.org/"><img src="https://raw.githubusercontent.com/saketkc/nesstarR/main/man/figures/logo.png" height="120" alt="nesstarR"></a>
-  <a href="https://alethia.saketlab.org/cli/R/"><img src="https://raw.githubusercontent.com/saketlab/alethia/main/docs/assets/logo.svg" height="120" alt="alethiaR"></a>
+  <!-- <a href="https://alethia.saketlab.org/cli/R/"><img src="https://raw.githubusercontent.com/saketlab/alethia/main/docs/assets/logo.svg" height="120" alt="alethiaR"></a> -->
   <a href="https://lightson.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/lightson/main/man/figures/logo.png" height="120" alt="lightson"></a>
   <a href="https://varunayan.saketlab.org/R/"><img src="https://raw.githubusercontent.com/saketlab/varunayan/main/R/man/figures/logo.png" height="120" alt="varunayan"></a>
   <a href="https://vayuayan.saketlab.org/R/"><img src="https://raw.githubusercontent.com/saketlab/vayuayan/main/R/man/figures/logo.png" height="120" alt="vayuayan"></a>
@@ -61,10 +61,14 @@ Surveys, census, antimicrobial resistance, climate and air quality, and the tool
 | `anumaan` | Antimicrobial resistance surveillance preprocessing and burden estimation | [saketlab/anumaan](https://github.com/saketlab/anumaan) | [saketlab.github.io/anumaan](https://saketlab.github.io/anumaan/) |
 | `mospiR` | Client for the MoSPI microdata portal | [saketkc/mospiR](https://github.com/saketkc/mospiR) | [mospir.saketlab.org](https://mospir.saketlab.org/) |
 | `nesstarR` | Read and export NESSTAR binary containers | [saketkc/nesstarR](https://github.com/saketkc/nesstarR) | [nesstarr.saketlab.org](https://nesstarr.saketlab.org/) |
-| `alethiaR` | Match and deduplicate messy entity names against a reference list | [saketlab/alethia](https://github.com/saketlab/alethia) | [alethia.saketlab.org/cli/R](https://alethia.saketlab.org/cli/R/) |
 | `lightson` | Download and analyse nighttime lights satellite data | [saketlab/lightson](https://github.com/saketlab/lightson) | [lightson.saketlab.org](https://lightson.saketlab.org/) |
 | `varunayan` | Download and process climate data from ERA5, IMD, HadEX3, and CRU TS | [saketlab/varunayan](https://github.com/saketlab/varunayan) | [varunayan.saketlab.org/R](https://varunayan.saketlab.org/R/) |
 | `vayuayan` | Air quality data from Indian monitoring networks (CPCB, OAQ) and satellites (WUSTL PM2.5) | [saketlab/vayuayan](https://github.com/saketlab/vayuayan) | [vayuayan.saketlab.org/R](https://vayuayan.saketlab.org/R/) |
+
+<!-- alethiaR is out of the registry for now. To restore it, uncomment its logo, put this row back in the table, and add it to the install list and to packages.json:
+| `alethiaR` | Match and deduplicate messy entity names against a reference list | [saketlab/alethia](https://github.com/saketlab/alethia) | [alethia.saketlab.org/cli/R](https://alethia.saketlab.org/cli/R/) |
+{"package": "alethiaR", "url": "https://github.com/saketlab/alethia", "subdir": "R", "branch": "main"}
+-->
 
 ## Install
 
@@ -98,7 +102,7 @@ install.packages(c(
   "bharatverse", "nfhs1", "nfhs2", "nfhs3", "nfhs4", "nfhs5", "lasi",
   "consumptionsurveyindia", "educationsurveyindia",
   "householdtravelsurveyindia", "timeusesurveyindia", "censusindia",
-  "anumaan", "mospiR", "nesstarR", "alethiaR", "lightson", "varunayan",
+  "anumaan", "mospiR", "nesstarR", "lightson", "varunayan",
   "vayuayan"
 ))
 ```

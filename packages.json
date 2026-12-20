@@ -1,11 +1,9 @@
 [
     {
-        "package": "censusindia",
-        "url": "https://github.com/saketlab/censusindia"
-    },
-    {
-        "package": "anumaan",
-        "url": "https://github.com/saketlab/anumaan"
+        "package": "genevintage",
+        "url": "https://github.com/saketlab/genevintage",
+        "subdir": "R",
+        "branch": "main"
     },
     {
         "package": "seqout",
@@ -14,8 +12,72 @@
         "branch": "main"
     },
     {
-        "package": "genevintage",
-        "url": "https://github.com/saketlab/genevintage",
+        "package": "SexSeek",
+        "url": "https://github.com/saketlab/SexSeek"
+    },
+    {
+        "package": "bharatverse",
+        "url": "https://github.com/saketlab/bharatverse"
+    },
+    {
+        "package": "nfhs1",
+        "url": "https://github.com/saketlab/nfhs1"
+    },
+    {
+        "package": "nfhs2",
+        "url": "https://github.com/saketlab/nfhs2"
+    },
+    {
+        "package": "nfhs3",
+        "url": "https://github.com/saketlab/nfhs3"
+    },
+    {
+        "package": "nfhs4",
+        "url": "https://github.com/saketlab/nfhs4"
+    },
+    {
+        "package": "nfhs5",
+        "url": "https://github.com/saketlab/nfhs5"
+    },
+    {
+        "package": "lasi",
+        "url": "https://github.com/saketlab/lasi"
+    },
+    {
+        "package": "consumptionsurveyindia",
+        "url": "https://github.com/saketlab/consumptionsurveyindia"
+    },
+    {
+        "package": "educationsurveyindia",
+        "url": "https://github.com/saketlab/educationsurveyindia"
+    },
+    {
+        "package": "householdtravelsurveyindia",
+        "url": "https://github.com/saketlab/householdtravelsurveyindia"
+    },
+    {
+        "package": "timeusesurveyindia",
+        "url": "https://github.com/saketkc/timeusesurveyindia"
+    },
+    {
+        "package": "censusindia",
+        "url": "https://github.com/saketlab/censusindia"
+    },
+    {
+        "package": "anumaan",
+        "url": "https://github.com/saketlab/anumaan"
+    },
+    {
+        "package": "mospiR",
+        "url": "https://github.com/saketkc/mospiR"
+    },
+    {
+        "package": "nesstarR",
+        "url": "https://github.com/saketkc/nesstarR"
+    },
+    {
+        "package": "alethiaR",
+        "url": "https://github.com/saketlab/alethia",
         "subdir": "R",
         "branch": "main"
     },
@@ -34,23 +96,5 @@
         "url": "https://github.com/saketlab/vayuayan",
         "subdir": "R",
         "branch": "main"
-    },
-    {
-        "package": "mospiR",
-        "url": "https://github.com/saketkc/mospiR"
-    },
-    {
-        "package": "nesstarR",
-        "url": "https://github.com/saketkc/nesstarR"
-    },
-    {
-        "package": "alethiaR",
-        "url": "https://github.com/saketlab/alethia",
-        "subdir": "R",
-        "branch": "main"
-    },
-    {
-        "package": "SexSeek",
-        "url": "https://github.com/saketlab/SexSeek"
     }
 ]

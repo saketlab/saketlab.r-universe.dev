@@ -33,10 +33,10 @@ Surveys, census, antimicrobial resistance, climate and air quality, and the tool
   <a href="https://consumptionsurveyindia.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/consumptionsurveyindia/main/man/figures/logo.png" height="120" alt="consumptionsurveyindia"></a>
   <a href="https://esi.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/educationsurveyindia/main/man/figures/logo.png" height="120" alt="educationsurveyindia"></a>
   <a href="https://householdtravelsurveyindia.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/householdtravelsurveyindia/main/man/figures/logo.png" height="120" alt="householdtravelsurveyindia"></a>
-  <a href="https://timeusesurveyindia.saketlab.org/"><img src="https://raw.githubusercontent.com/saketkc/timeusesurveyindia/main/man/figures/logo.png" height="120" alt="timeusesurveyindia"></a>
+  <a href="https://timeusesurveyindia.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/timeusesurveyindia/main/man/figures/logo.png" height="120" alt="timeusesurveyindia"></a>
   <a href="https://censusindia.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/censusindia/main/man/figures/logo.png" height="120" alt="censusindia"></a>
   <a href="https://saketlab.github.io/anumaan/"><img src="https://raw.githubusercontent.com/saketlab/anumaan/main/man/figures/logo.png" height="120" alt="anumaan"></a>
-  <a href="https://mospir.saketlab.org/"><img src="https://raw.githubusercontent.com/saketkc/mospiR/main/man/figures/logo.png" height="120" alt="mospiR"></a>
+  <a href="https://mospir.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/mospiR/main/man/figures/logo.png" height="120" alt="mospiR"></a>
   <a href="https://nesstarr.saketlab.org/"><img src="https://raw.githubusercontent.com/saketkc/nesstarR/main/man/figures/logo.png" height="120" alt="nesstarR"></a>
   <!-- <a href="https://alethia.saketlab.org/cli/R/"><img src="https://raw.githubusercontent.com/saketlab/alethia/main/docs/assets/logo.svg" height="120" alt="alethiaR"></a> -->
   <a href="https://lightson.saketlab.org/"><img src="https://raw.githubusercontent.com/saketlab/lightson/main/man/figures/logo.png" height="120" alt="lightson"></a>
@@ -56,10 +56,10 @@ Surveys, census, antimicrobial resistance, climate and air quality, and the tool
 | `consumptionsurveyindia` | Household consumption expenditure surveys of India (NSS), 1983 to 2023-24 | [saketlab/consumptionsurveyindia](https://github.com/saketlab/consumptionsurveyindia) | [consumptionsurveyindia.saketlab.org](https://consumptionsurveyindia.saketlab.org/) |
 | `educationsurveyindia` | Education survey microdata of India (NSS 80th round) | [saketlab/educationsurveyindia](https://github.com/saketlab/educationsurveyindia) | [esi.saketlab.org](https://esi.saketlab.org/) |
 | `householdtravelsurveyindia` | India's National Household Travel Survey, 2025-26 | [saketlab/householdtravelsurveyindia](https://github.com/saketlab/householdtravelsurveyindia) | [householdtravelsurveyindia.saketlab.org](https://householdtravelsurveyindia.saketlab.org/) |
-| `timeusesurveyindia` | India's Time Use Survey microdata | [saketkc/timeusesurveyindia](https://github.com/saketkc/timeusesurveyindia) | [timeusesurveyindia.saketlab.org](https://timeusesurveyindia.saketlab.org/) |
+| `timeusesurveyindia` | India's Time Use Survey microdata | [saketlab/timeusesurveyindia](https://github.com/saketlab/timeusesurveyindia) | [timeusesurveyindia.saketlab.org](https://timeusesurveyindia.saketlab.org/) |
 | `censusindia` | Digitised Census of India (1901–2011) | [saketlab/censusindia](https://github.com/saketlab/censusindia) | [censusindia.saketlab.org](https://censusindia.saketlab.org/) |
 | `anumaan` | Antimicrobial resistance surveillance preprocessing and burden estimation | [saketlab/anumaan](https://github.com/saketlab/anumaan) | [saketlab.github.io/anumaan](https://saketlab.github.io/anumaan/) |
-| `mospiR` | Client for the MoSPI microdata portal | [saketkc/mospiR](https://github.com/saketkc/mospiR) | [mospir.saketlab.org](https://mospir.saketlab.org/) |
+| `mospiR` | Client for the MoSPI microdata portal | [saketlab/mospiR](https://github.com/saketlab/mospiR) | [mospir.saketlab.org](https://mospir.saketlab.org/) |
 | `nesstarR` | Read and export NESSTAR binary containers | [saketkc/nesstarR](https://github.com/saketkc/nesstarR) | [nesstarr.saketlab.org](https://nesstarr.saketlab.org/) |
 | `lightson` | Download and analyse nighttime lights satellite data | [saketlab/lightson](https://github.com/saketlab/lightson) | [lightson.saketlab.org](https://lightson.saketlab.org/) |
 | `varunayan` | Download and process climate data from ERA5, IMD, HadEX3, and CRU TS | [saketlab/varunayan](https://github.com/saketlab/varunayan) | [varunayan.saketlab.org/R](https://varunayan.saketlab.org/R/) |
